@@ -93,3 +93,76 @@ Cupcake Lending 서비스의 API는 두가지 입니다.
   "message": "Internal Server Error"
 }
 ```
+
+## Stop Plan
+**`PUT /plans/:planId/stop`**
+> plan을 멈춥니다.
+
+### Request
+**[ parameters ]**
+- planId: 멈출 플랜의 ID
+
+### Response
+**[ Status 200 ]**
+> 
+
+```
+{
+  message: 'success',
+}
+```
+
+**[ Status 400 ]**
+> 파라미터가 올바르지 않은 경우
+
+```
+{
+  "message": "Wrong Parameter"
+}
+```
+
+**[ Status 500 ]**
+> 서버 내부에서 에러가 일어난 경우
+
+```
+{
+  "message": "Internal Server Error"
+}
+```
+
+
+## Resume Plan
+**`PUT /plans/:planId/resume`**
+> plan을 재개합니다.
+
+### Request
+**[ parameters ]**
+- planId: 재개할 플랜의 ID
+
+### Response
+**[ Status 200 ]**
+> 
+
+```
+{
+  message: 'success',
+}
+```
+
+**[ Status 400 ]**
+> 파라미터가 올바르지 않은 경우
+
+```
+{
+  "message": "Wrong Parameter"
+}
+```
+
+**[ Status 500 ]**
+> 서버 내부에서 에러가 일어난 경우
+
+```
+{
+  "message": "Internal Server Error"
+}
+```
