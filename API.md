@@ -25,12 +25,14 @@ Cupcake Lending 서비스의 API는 두가지 입니다.
           lender: "0x12o3u",
           erc20ContractAddr: "0xo234u5o",
           initialBalance: 120000,
-          availableBalance: 30000
+          availableBalance: 30000,
+          isStopped: false
       }, {...}, {...}
     ]
   }
 }
 ```
+
 
 **[ Status 400 ]**
 > 파라미터가 올바르지 않은 경우
